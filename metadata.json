@@ -1,0 +1,8 @@
+{
+  "name": "Líderes Jovens",
+  "description": "Dashboard administrativo para gerenciamento de ministérios de jovens (jovens, presenças, eventos, financeiro e gerador de devocionais por IA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
